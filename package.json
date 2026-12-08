@@ -12,8 +12,8 @@
   },
   "devDependencies": {
     "@kjanat/actionlint": "1.17.1",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "prettier-plugin-slidev": "1.0.5"
   },
-  "packageManager": "pnpm@12.23.0"
+  "packageManager": "pnpm@12.27.0"
 }
