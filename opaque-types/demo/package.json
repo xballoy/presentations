@@ -20,7 +20,7 @@
     "vitest": "catalog:demo"
   },
   "dependencies": {
-    "valibot": "1.5.0",
+    "valibot": "1.6.0",
     "zod": "4.6.7"
   }
 }
