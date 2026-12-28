@@ -6,7 +6,6 @@ info: false
 class: text-center
 drawings:
   persist: false
-mdc: true
 duration: 60min
 routerMode: hash
 ---
